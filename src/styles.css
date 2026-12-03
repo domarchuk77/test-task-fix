@@ -11,10 +11,7 @@ body {
 
 h1 {
   font-size: 3rem;
-
-  &:hover {
-    border-bottom: 2px solid #ffd43b;
-  }
+  border-bottom: 2px solid #ffd43b;
 }
 
 button {
@@ -59,7 +56,7 @@ button {
   border-radius: 6px;
   padding: 1rem;
   width: 210px;
-  margin-bottom: 1rem;
+  margin: 0 auto 1rem;
   position: relative;
   z-index: 1;
 
