@@ -1,11 +1,14 @@
 import { useState } from 'react';
 
+const MENU_HEIGHT = 160;
+
 export default function Dropdown({ options, value, onChange }) {
   const [open, setOpen] = useState(false);
   const [up, setUp] = useState(false);
 
-  const toggle = () => {
-    if (!open) setUp(window.innerHeight < 500);
+  const toggle = (e) => {
+    const spaceBelow = window.innerHeight - e.currentTarget.getBoundingClientRect().bottom;
+    if (!open) setUp(spaceBelow < MENU_HEIGHT);
     setOpen((o) => !o);
   };
 
